@@ -41,4 +41,4 @@ Tengo especial interés en tres áreas:
 
 ## 📫 Contacto
 
-[LinkedIn](https://linkedin.com/in/TU_USUARIO) · [Correo](mailto:juan.ticlia@utec.edu.pe)
+[LinkedIn](https://www.linkedin.com/in/juan-ticlia-0229a2428) · [Correo](mailto:juan.ticlia@utec.edu.pe)
