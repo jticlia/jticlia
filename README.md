@@ -16,10 +16,21 @@ Tengo especial interés en tres áreas:
 
 ## 🧠 Stack
 
-**Sistemas & Bajo nivel:** C, C++, Verilog, Bash, Assembly
-**Backend & Web:** Java, Python, TypeScript, Spring Boot, React, Next.js, Node.js
-**Datos:** PostgreSQL, MongoDB, DynamoDB, SQL Server
-**Herramientas:** Docker, Jenkins, AWS, Google Cloud Platform, Git, Arch Linux
+**Sistemas & Bajo nivel**
+<br>
+![Sistemas](https://skillicons.dev/icons?i=c,cpp,bash,linux,arch)
+
+**Backend & Web**
+<br>
+![Backend](https://skillicons.dev/icons?i=java,python,typescript,spring,react,nextjs,nodejs)
+
+**Datos**
+<br>
+![Datos](https://skillicons.dev/icons?i=postgres,mongodb,mysql)
+
+**Herramientas**
+<br>
+![Herramientas](https://skillicons.dev/icons?i=docker,jenkins,aws,gcp,git)
 
 ## 📌 Proyectos destacados
 
